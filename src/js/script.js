@@ -53,7 +53,15 @@ const presentReloadAlert = async (header, message) => {
 };
 
 const checkForUpdate = async (auto = false) => {
-  const result = await LiveUpdate.sync();
+  let result;
+  try {
+    result = await LiveUpdate.sync();
+  } catch {
+    if (!auto) {
+      await presentToast('The update check failed. Please try again.');
+    }
+    return;
+  }
   setText('last-sync', new Date().toLocaleTimeString());
   await refresh();
   if (result.nextBundleId) {
