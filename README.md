@@ -31,9 +31,9 @@ It ships with a **pre-configured Capawesome Cloud app**, so live updates work ou
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org)
-- Android: [Android Studio](https://developer.android.com/studio)
-- iOS: [Xcode](https://apps.apple.com/app/xcode/id497799835) (dependencies are managed with Swift Package Manager — no CocoaPods needed)
+- [Node.js](https://nodejs.org) 24 or later
+- Android: [Android Studio](https://developer.android.com/studio) 2026.1.4 or later
+- iOS: [Xcode](https://apps.apple.com/app/xcode/id497799835) 27 or later (dependencies are managed with Swift Package Manager — no CocoaPods needed)
 - Electron: no extra tooling — the Electron dependencies in `electron/` are installed automatically by the `postinstall` script
 
 ### Installation
